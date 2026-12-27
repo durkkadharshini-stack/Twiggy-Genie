@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twiggy Genie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+            <h2>✨ Twiggy Genie</h2>
+            <p>Your AI Food Assistant</p>
+
+            <button onclick="newChat()">＋ New Chat</button>
+
+            <div class="status">
+                <span></span> Assistant Online
+            </div>
+        </aside>
+
+        <main class="chat-section">
+
+            <header>
+                <h3>What are you craving today? 🍕</h3>
+                <p>Discover food with your personal AI assistant</p>
+            </header>
+
+            <div class="chat" id="chat">
+                <div class="message bot">
+                    Hi! 👋 I'm Twiggy Genie.
+                    How can I help you today?
+                </div>
+            </div>
+
+            <div class="suggestions">
+                <button onclick="quickMessage('Show restaurants')">
+                    🍴 Find Restaurants
+                </button>
+                <button onclick="quickMessage('Show my cart')">
+                    🛒 My Cart
+                </button>
+                <button onclick="quickMessage('Recommend food')">
+                    ✨ Recommend Food
+                </button>
+            </div>
+
+            <div class="input-area">
+                <input id="userInput"
+                       placeholder="Ask Twiggy Genie..."
+                       onkeydown="if(event.key==='Enter') sendMessage()">
+                <button onclick="sendMessage()">➤</button>
+            </div>
+
+        </main>
+
+        <aside class="cart-section">
+            <h3>🛒 Your Cart</h3>
+            <div id="cartItems">
+                <p>Your cart is empty</p>
+            </div>
+            <div class="total">
+                Total: ₹<span id="total">0</span>
+            </div>
+        </aside>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
