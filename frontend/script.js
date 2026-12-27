@@ -1,5 +1,5 @@
-const API = "http://127.0.0.1:8004";
-const AI_API = "http://127.0.0.1:8004";
+const API = window.location.origin;
+const AI_API = window.location.origin;
 const USER_ID = 1;
 
 let pendingOrder = false;

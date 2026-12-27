@@ -1,4 +1,5 @@
 import json
+import os
 import re
 
 from fastapi import APIRouter
@@ -11,7 +12,12 @@ from backend.auth import create_token
 
 router = APIRouter()
 
-MCP_URL = "http://127.0.0.1:8001/mcp"
+PORT = os.getenv("PORT", "8004")
+
+MCP_URL = os.getenv(
+    "MCP_URL",
+    f"http://127.0.0.1:{PORT}/mcp"
+)
 USER_ID = 1
 
 
